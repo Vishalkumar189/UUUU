@@ -688,8 +688,46 @@ footer {
     }
 
     .music-player {
-        right: 10px;
-        bottom: 10px;
+        right: 12px;
+        bottom: calc(env(safe-area-inset-bottom, 0px) + 20px);
+        z-index: 1000;
+        gap: 8px;
+        min-height: 52px;
+        padding: 6px 12px 6px 7px;
+        background: #1c0b14f5;
+    }
+
+    .music-player button {
+        display: grid;
+        flex: 0 0 42px;
+        width: 42px;
+        height: 42px;
+        place-items: center;
+        font-size: 24px;
+    }
+
+    .music-player span {
+        font-size: 10px;
+        letter-spacing: 0.12em;
+        white-space: nowrap;
+    }
+
+    .video-screen {
+        padding: 52px 5vw;
+    }
+
+    .video-screen video {
+        width: auto;
+        height: auto;
+        max-width: 90vw;
+        max-height: 78svh;
+        border-radius: 12px;
+        box-shadow: 0 0 0 1px #e9c27a66, 0 20px 70px #000b;
+    }
+
+    .skip-video {
+        top: 12px;
+        right: 12px;
     }
 
 }
@@ -704,50 +742,4 @@ footer {
         font-size: 34px;
     }
 
-}
-
-
-@media (max-width: 650px) {
-       .music-player {
-                  right: 12px;
-                  bottom: calc(env(safe-area-inset-bottom, 0px) + 20px);
-                  z-index: 1000;
-                  gap: 8px;
-                  min-height: 52px;
-                  padding: 6px 12px 6px 7px;
-                  background: #1c0b14f5;
-       }
-
-       .music-player button {
-                  display: grid;
-                  flex: 0 0 42px;
-                  width: 42px;
-                  height: 42px;
-                  place-items: center;
-                  font-size: 24px;
-       }
-
-       .music-player span {
-                  font-size: 10px;
-                  letter-spacing: 0.12em;
-                  white-space: nowrap;
-       }
-
-       .video-screen {
-                  padding: 52px 5vw;
-       }
-
-       .video-screen video {
-                  width: auto;
-                  height: auto;
-                  max-width: 90vw;
-                  max-height: 78svh;
-                  border-radius: 12px;
-                  box-shadow: 0 0 0 1px #e9c27a66, 0 20px 70px #000b;
-    }
-
-    .skip-video {
-        top: 12px;
-        right: 12px;
-    }
 }
