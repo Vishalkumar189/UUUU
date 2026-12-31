@@ -743,3 +743,41 @@ footer {
     }
 
 }
+
+@media (max-width: 900px) {
+
+    .music-player {
+        right: 12px;
+        bottom: calc(env(safe-area-inset-bottom, 0px) + 20px);
+        max-width: calc(100vw - 24px);
+    }
+
+    .music-player span {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .video-screen {
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+        padding: calc(env(safe-area-inset-top, 0px) + 52px) 16px calc(env(safe-area-inset-bottom, 0px) + 16px);
+        overflow: hidden;
+    }
+
+    .video-screen video {
+        width: auto;
+        height: auto;
+        max-width: calc(100vw - 32px);
+        max-height: calc(100vh - 100px);
+        max-height: calc(100dvh - 100px);
+        object-fit: contain;
+    }
+
+    .skip-video {
+        top: max(12px, env(safe-area-inset-top, 0px));
+        right: 12px;
+    }
+
+}
