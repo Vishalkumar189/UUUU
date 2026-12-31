@@ -747,9 +747,19 @@ footer {
 @media (max-width: 900px) {
 
     .music-player {
-        right: 12px;
+        left: 12px;
+        right: auto;
         bottom: calc(env(safe-area-inset-bottom, 0px) + 20px);
         max-width: calc(100vw - 24px);
+    }
+
+    .music-player button {
+        display: grid;
+        flex: 0 0 42px;
+        width: 42px;
+        height: 42px;
+        place-items: center;
+        font-size: 24px;
     }
 
     .music-player span {
