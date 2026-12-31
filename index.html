@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10070d">
+
+    <title>For My Love ❤️ | Happy New Year 2027</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Background effects -->
+    <canvas id="stars"></canvas>
+    <canvas id="fireworks"></canvas>
+
+    <!-- Background Music Player -->
+    <div class="music-player">
+        <button id="musicToggle" aria-label="Toggle music">♫</button>
+        <span id="musicLabel">OUR LITTLE SONG</span>
+        <audio id="bgMusic" loop>
+            <source src="music/our-song.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainContent">
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+
+            <div class="glow glow-one"></div>
+            <div class="glow glow-two"></div>
+
+            <div class="eyebrow fade">
+                A LITTLE MIDNIGHT MAGIC · 2027
+            </div>
+
+            <h1 class="fade">
+                Hey,<br>
+                <em>Beautiful.</em>
+            </h1>
+
+            <!-- <p class="subtitle fade">
+                Before the year turns a page, I wanted to make
+                one little corner of the internet just for you.
+            </p> -->
+
+            <button class="btn surprise-btn fade" id="surpriseBtn">
+                YOUR SURPRISE AWAITS ✦
+            </button>
+
+            <!-- <div class="scroll">
+                SCROLL TO UNWRAP
+            </div> -->
+
+        </section>
+
+
+        <!-- COUNTDOWN SECTION -->
+        <section id="countdown">
+
+            <div class="content fade">
+
+                <div class="kicker">
+                    ONE MORE MOMENT, ONE MORE WISH
+                </div>
+
+                <h2>
+                    HAPPY NEW YEAR <em>US.</em>
+                </h2>
+
+                <p class="copy">
+                    A new year is almost here. And if I get to
+                    make one wish, it's for more laughter,
+                    more little adventures, and more moments with you.
+                </p>
+
+                <div class="timer">
+
+                    <div class="timebox">
+                        <span class="heart-icon" role="img" aria-label="Red heart">❤️</span>
+                    </div>
+
+                    <div class="timebox">
+                        <span class="heart-icon" role="img" aria-label="Pink heart">🩷</span>
+                    </div>
+
+                    <div class="timebox">
+                        <span class="heart-icon" role="img" aria-label="Purple heart">💜</span>
+                    </div>
+
+                    <div class="timebox">
+                        <span class="heart-icon" role="img" aria-label="White heart">🤍</span>
+                    </div>
+
+                </div>
+
+                <button class="btn" id="sparkleBtn">
+                    Make it sparkle ✨
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- TYPING ANIMATION SECTION -->
+        <section id="typed-message">
+
+            <div class="content fade">
+
+                <div class="kicker">
+                    A FEW WORDS, JUST FOR YOU
+                </div>
+
+                <h2>
+                    If I could tell you <em>one thing...</em>
+                </h2>
+
+                <p class="copy typewriter" id="typewriter"></p>
+
+                <div class="divider"></div>
+
+                <button class="btn" id="retypeBtn">
+                    Read it again ✦
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOVE LETTER SECTION -->
+        <section id="letter">
+
+            <div class="content fade">
+
+                <div class="kicker">
+                    A NOTE FROM MY HEART
+                </div>
+
+                <h2>
+                    To my <em>favourite person.</em>
+                </h2>
+
+                <div class="letter-card">
+
+                    <div class="letter">
+
+My love,
+
+Aalu khare-khare, tamatar sade-sade,
+Aapko naya saal mubarak ho bistar pe pade-pade.
+
+You make ordinary days feel a little brighter,
+and even the smallest moments feel worth remembering.
+
+Sardi mein kulfi, garmi mein aam,
+Razai mein ghuse raho, sabko Happy New Year ka salaam!
+
+Thank you for being you.
+
+Raat ko jaage, din mein soye,
+Naya saal aa gaya, aur tum ab tak sapno mein khoye!
+
+Happy New Year, my beautiful girl. ❤️
+
+                    </div>
+
+                    <div class="signature">
+                        Always yours ♡
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MEMORIES / PHOTOS SECTION -->
+        <section id="memories">
+
+            <div class="content fade">
+
+                <div class="kicker">
+                    LITTLE MOMENTS, BIG FEELINGS
+                </div>
+
+                <h2>
+                    Our kind of <em>magic.</em>
+                </h2>
+
+                <p class="copy">
+                    Every picture holds a memory.
+                    Here are a few moments I never want to forget.
+                </p>
+
+                <div class="gallery">
+
+                    <div class="photo">
+                        <img src="images/memory-1.png"
+                             alt="Our first memory">
+                    </div>
+
+                    <div class="photo">
+                        <img src="images/memory-2.png"
+                             alt="Our beautiful memory">
+                    </div>
+
+                    <div class="photo">
+                        <img src="images/memory-3.png"
+                             alt="Our favourite moment">
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECRET PASSWORD SECTION -->
+        <section id="secret">
+
+            <div class="content fade">
+
+                <div class="kicker">
+                    A LITTLE SECRET, ONLY FOR YOU
+                </div>
+
+                <h2>
+                    One more <em>surprise.</em>
+                </h2>
+
+                <p class="copy">
+                    There's a little letter tucked away here.
+                    Enter our special password to open it. ❤️
+                </p>
+
+                <div class="lockbox">
+
+                    <div class="lock-icon">♡</div>
+
+                    <input
+                        type="password"
+                        id="secretPassword"
+                        placeholder="Enter our secret password"
+                    >
+
+                    <button class="btn" id="unlockBtn">
+                        Unlock my letter ♡
+                    </button>
+
+                    <p id="passwordHint"></p>
+
+                </div>
+
+                <div id="secretLetter" class="secret-letter">
+
+                    My sweetest love,
+
+                    This is my little secret message for you.
+
+                    No matter how busy life gets, I want you
+                    to know that you matter to me.
+
+                    I hope this year brings us closer,
+                    gives us beautiful memories, and reminds
+                    us to choose each other with kindness.
+
+                    You are my favourite notification,
+                    my unexpected smile, and one of the
+                    loveliest parts of my life.
+
+                    Happy New Year, sweetheart. ❤️
+
+                    Always yours.
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FINAL SECTION -->
+        <section class="final" id="final">
+
+            <div class="content fade">
+
+                <div class="heart">♥</div>
+
+                <div class="kicker">
+                    12 MONTHS. 365 CHANCES TO LOVE LIFE.
+                </div>
+
+                <h2>
+                    Happy New Year,<br>
+                    <em>my love.</em>
+                </h2>
+
+                <p class="copy">
+                    Whatever this year brings, I hope you
+                    never forget how loved, valued, and
+                    beautiful you are.
+
+                    Here's to a year that feels as lovely as you do.
+                </p>
+
+                <div class="divider"></div>
+
+                <button class="btn" id="finalWishBtn">
+                    One last wish ✨
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        MADE WITH LOVE · JUST FOR YOU · 2027
+    </footer>
+
+
+    <!-- FULL SCREEN SURPRISE VIDEO -->
+    <div id="videoScreen" class="video-screen">
+
+        <video
+            id="surpriseVideo"
+            playsinline
+            preload="metadata"
+        >
+            <source src="videos/my-surprise.mp4" type="video/mp4">
+            Your browser does not support video.
+        </video>
+
+        <button id="skipVideo" class="skip-video">
+            Skip Video ✕
+        </button>
+
+        <p id="videoError" class="video-error">
+            Video couldn't be played. Check that its MP4 file in the videos folder is valid.
+        </p>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
